@@ -56,4 +56,5 @@ app.post("/chat", (req, res) => {
   apiReq.end();
 });
 
+const PORT = process.env.PORT || 380;
 app.listen(PORT, "0.0.0.0", () => console.log(`✅ Backend ND5 démarré sur port ${PORT}`));
